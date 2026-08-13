@@ -1,4 +1,4 @@
-#Umbro
+# Umbro
 
 O Umbro é um sistema de armazenamento e catalogação de arquivos de texto que utiliza um bot do Discord como interface de armazenamento e uma LLM local (via Ollama) para gerar automaticamente os metadados dos arquivos.
 
