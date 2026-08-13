@@ -162,7 +162,3 @@ O cog `Logs` registra, por usuário, as mensagens enviadas (conteúdo de texto o
 ## Status
 
 O Umbro está em desenvolvimento. A implementação atual cobre o recebimento, classificação, criptografia, armazenamento e catalogação automatizada dos arquivos, além de logging por usuário.
-
-### Possíveis melhorias futuras
-- Comando para busca/recuperação e descriptografia de um arquivo já catalogado a partir do seu `id`.
-- Garantir a limpeza do arquivo temporário `.enc` mesmo quando a classificação não corresponde a nenhum canal configurado.
