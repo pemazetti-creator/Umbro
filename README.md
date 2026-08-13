@@ -2,7 +2,7 @@
 
 O Umbro é o **backend** de um sistema de armazenamento e catalogação de arquivos de texto. Ele utiliza um bot do Discord como interface de armazenamento e uma LLM local (via [Ollama](https://ollama.com)) para gerar automaticamente os metadados dos arquivos.
 
-> A interface de usuário do projeto é o [**Atlas**](#) *(link do repositório aqui)*, mantida em repositório separado. O Umbro cuida apenas do recebimento, classificação, criptografia, armazenamento e catalogação dos arquivos — quem consome esses dados (via `titulos.json` ou outra integração) é o Atlas.
+> A interface de usuário do projeto é o [**Atlas**](#) *(https://github.com/pemazetti-creator/Atlas/tree/main)*, mantida em repositório separado. O Umbro cuida apenas do recebimento, classificação, criptografia, armazenamento e catalogação dos arquivos — quem consome esses dados (via `titulos.json` ou outra integração) é o Atlas.
 
 O sistema recebe arquivos `.txt`, criptografa seu conteúdo e armazena o arquivo criptografado em um canal do Discord de acordo com seu nível de classificação. Cada arquivo recebe um identificador próprio, utilizado para relacioná-lo aos seus respectivos metadados.
 
